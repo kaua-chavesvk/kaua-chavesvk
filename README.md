@@ -1,5 +1,7 @@
 # Kauã Chaves
 
+**Português** · [English](https://github.com/kaua-chavesvk/kaua-chavesvk/blob/main/README.en.md)
+
 Estudo **Análise e Desenvolvimento de Sistemas na Unifametro**, em Fortaleza (CE), e busco um **estágio em TI**. Meus projetos envolvem interfaces responsivas, integração com APIs e aplicações com autenticação e banco de dados.
 
 [Ver currículo e contato](https://kaua-chavesvk.github.io/web-curiculo/)
