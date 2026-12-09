@@ -2,11 +2,17 @@
 
 **Português** · [English](https://github.com/kaua-chavesvk/kaua-chavesvk/blob/main/README.en.md)
 
-Estudo **Análise e Desenvolvimento de Sistemas na Unifametro**, em Fortaleza (CE), e busco um **estágio em TI**. Meus projetos envolvem interfaces responsivas, integração com APIs e aplicações com autenticação e banco de dados.
+Estudo **Análise e Desenvolvimento de Sistemas na Unifametro**, em Fortaleza (CE), e atuo como **estagiário de TI na Metroman**. Meus projetos envolvem interfaces responsivas, integração com APIs e aplicações com autenticação e banco de dados.
 
 [Ver currículo e contato](https://kaua-chavesvk.github.io/web-curiculo/)
 
 ## Projetos em destaque
+
+### AgendaFácil
+
+Aplicação de agendamento com Java, Spring Boot, React, TypeScript e PostgreSQL. Um teste de integração verifica que duas solicitações simultâneas para o mesmo horário geram uma única reserva.
+
+[Abrir aplicação](https://agendafacil-blush.vercel.app) · [Código e documentação](https://github.com/kaua-chavesvk/agendafacil#readme)
 
 ### EquipeDesk
 
@@ -19,6 +25,14 @@ Sistema de atendimento interno que organiza chamados em fila e em um quadro Kanb
 <a href="https://github.com/kaua-chavesvk/equipedesk/blob/main/artifacts/workspace-kanban-dark-desktop.png">
   <img src="https://raw.githubusercontent.com/kaua-chavesvk/equipedesk/main/artifacts/workspace-kanban-dark-desktop.png" alt="Quadro Kanban de chamados do EquipeDesk em tema escuro" width="620">
 </a>
+
+### Trilha
+
+Aplicação de recrutamento com Java, Spring Boot, React e PostgreSQL. A etapa da candidatura e seu histórico são atualizados na mesma transação.
+
+[Experimentar sem cadastro](https://trilha-processo-seletivo.vercel.app) · [Código e documentação](https://github.com/kaua-chavesvk/processo-seletivo#readme)
+
+## Outros projetos
 
 ### TicketNow
 
