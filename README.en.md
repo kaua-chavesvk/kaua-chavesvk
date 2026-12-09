@@ -2,11 +2,17 @@
 
 [Português](https://github.com/kaua-chavesvk/kaua-chavesvk/blob/main/README.md) · **English**
 
-I study Systems Analysis and Development at Unifametro in Fortaleza, Brazil, and I’m looking for an **IT internship**. I build responsive interfaces, integrate APIs, and work on applications with authentication and relational databases.
+I study Systems Analysis and Development at Unifametro in Fortaleza, Brazil, and I work as an **IT intern at Metroman**. I build responsive interfaces, integrate APIs, and work on applications with authentication and relational databases.
 
 [Résumé and contact information](https://kaua-chavesvk.github.io/web-curiculo/en/)
 
 ## Featured projects
+
+### AgendaFácil
+
+An appointment booking app built with Java, Spring Boot, React, TypeScript, and PostgreSQL. An integration test checks that two simultaneous requests for the same time slot result in exactly one booking.
+
+[Open the app](https://agendafacil-blush.vercel.app) · [Code and documentation](https://github.com/kaua-chavesvk/agendafacil/blob/main/README.en.md)
 
 ### EquipeDesk
 
@@ -19,6 +25,14 @@ An internal help desk with a ticket queue and a Kanban board. Each company has i
 <a href="https://github.com/kaua-chavesvk/equipedesk/blob/main/artifacts/workspace-kanban-dark-desktop.png">
   <img src="https://raw.githubusercontent.com/kaua-chavesvk/equipedesk/main/artifacts/workspace-kanban-dark-desktop.png" alt="EquipeDesk ticket board in dark mode" width="620">
 </a>
+
+### Trilha
+
+A recruitment app built with Java, Spring Boot, React, and PostgreSQL. A candidate's stage and history are updated in the same transaction.
+
+[Try the demo without signing up](https://trilha-processo-seletivo.vercel.app) · [Code and documentation](https://github.com/kaua-chavesvk/processo-seletivo/blob/main/README.en.md)
+
+## Other projects
 
 ### TicketNow
 
