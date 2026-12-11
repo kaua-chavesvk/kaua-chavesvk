@@ -6,6 +6,11 @@ Estudo **Análise e Desenvolvimento de Sistemas na Unifametro**, em Fortaleza (C
 
 [Ver currículo e contato](https://kaua-chavesvk.github.io/web-curiculo/)
 
+### Comece por aqui
+
+- **[Trilha](https://trilha-processo-seletivo.vercel.app)** — acompanhe uma candidatura pelos pontos de vista do recrutador e do candidato, sem cadastro.
+- **[AgendaFácil](https://agendafacil-blush.vercel.app)** — explore profissionais, serviços e horários disponíveis.
+
 ## Projetos em destaque
 
 ### AgendaFácil
@@ -28,7 +33,9 @@ Sistema de atendimento interno que organiza chamados em fila e em um quadro Kanb
 
 ### Trilha
 
-Aplicação de recrutamento com Java, Spring Boot, React e PostgreSQL. A etapa da candidatura e seu histórico são atualizados na mesma transação.
+No Trilha, o recrutador move a candidatura no quadro da vaga e o candidato acompanha a nova etapa e a orientação no histórico. A API grava a etapa e o histórico na mesma transação.
+
+**Tecnologias** · Java, Spring Boot, React e PostgreSQL.
 
 [Experimentar sem cadastro](https://trilha-processo-seletivo.vercel.app) · [Código e documentação](https://github.com/kaua-chavesvk/processo-seletivo#readme)
 
