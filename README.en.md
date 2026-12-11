@@ -6,6 +6,11 @@ I study Systems Analysis and Development at Unifametro in Fortaleza, Brazil, and
 
 [Résumé and contact information](https://kaua-chavesvk.github.io/web-curiculo/en/)
 
+**Try a project**
+
+- **[Trilha](https://trilha-processo-seletivo.vercel.app)** — follow an application from both the recruiter’s and the candidate’s perspectives, without signing up.
+- **[AgendaFácil](https://agendafacil-blush.vercel.app)** — browse professionals, services, and available time slots.
+
 ## Featured projects
 
 ### AgendaFácil
@@ -28,7 +33,9 @@ An internal help desk with a ticket queue and a Kanban board. Each company has i
 
 ### Trilha
 
-A recruitment app built with Java, Spring Boot, React, and PostgreSQL. A candidate's stage and history are updated in the same transaction.
+Recruiters move applications on a job board, and candidates see their new stage and guidance in their history. The API saves the stage and history together in a single transaction.
+
+**Built with** Java, Spring Boot, React, and PostgreSQL.
 
 [Try the demo without signing up](https://trilha-processo-seletivo.vercel.app) · [Code and documentation](https://github.com/kaua-chavesvk/processo-seletivo/blob/main/README.en.md)
 
